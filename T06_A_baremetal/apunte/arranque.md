@@ -428,7 +428,7 @@ Todo se corre desde `bbb-snake-c/`, anteponiendo `../../entorno/run`.
 
 ## 13. Dónde leer más
 
-Los manuales se descargan de los enlaces del `README.md` principal. Las páginas son las del PDF.
+Los manuales se descargan con los enlaces de [`manuales/`](../../manuales/). Las páginas son las del PDF.
 
 | Documento | Sección | Página | Tema |
 |---|---|---|---|

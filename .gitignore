@@ -7,3 +7,6 @@ MLO
 
 # Python
 __pycache__/
+
+# Manuales descargados: tienen copyright, no se suben
+manuales/*.pdf

@@ -18,6 +18,9 @@ explica qué pasa en la placa desde que se enciende hasta que corre la primera
 línea de C, con figuras y los paralelos con el arranque de una PC x86.
 Es un borrador.
 
+Los manuales de Arm y de Texas Instruments que se usan están listados en
+[`manuales/`](manuales/), con los enlaces de descarga y qué secciones leer.
+
 ## Archivos
 
 Todo está en [`T06_A_baremetal/bbb-snake-c/`](T06_A_baremetal/bbb-snake-c/).
