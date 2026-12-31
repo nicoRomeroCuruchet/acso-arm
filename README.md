@@ -11,6 +11,13 @@ y corre en dos máquinas con el mismo código:
   carga desde la tarjeta SD.
 - **QEMU** (máquina `vexpress-a9`): para probar sin la placa.
 
+## Apunte
+
+[**Arranque bare metal en ARMv7: de la tarjeta SD a `main`**](T06_A_baremetal/apunte/arranque.md)
+explica qué pasa en la placa desde que se enciende hasta que corre la primera
+línea de C, con figuras y los paralelos con el arranque de una PC x86.
+Es un borrador.
+
 ## Archivos
 
 Todo está en [`T06_A_baremetal/bbb-snake-c/`](T06_A_baremetal/bbb-snake-c/).

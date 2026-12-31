@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -64 1170 964" width="1170" height="964" font-family="DejaVu Sans Mono, Cascadia Code, Consolas, monospace">
+<rect x="-20" y="-64" width="1170" height="964" fill="white"/>
+<text x="190.0" y="-21.0" font-size="24" fill="#1971c2">PC (x86)</text>
+<text x="700.0" y="-21.0" font-size="24" fill="#1971c2">BeagleBone Black (ARMv7)</text>
+<text x="0.0" y="31.3" font-size="18" fill="#1e1e1e">Reset</text>
+<rect x="190.0" y="0.0" width="430.0" height="118.0" rx="8" fill="#e9ecef" stroke="#1e1e1e"/>
+<text x="200.0" y="29.2" font-size="20" fill="#1e1e1e">El procesador sale de reset</text>
+<text x="200.0" y="55.4" font-size="16" fill="#1e1e1e">Modo real, 16 bits</text>
+<text x="200.0" y="74.6" font-size="16" fill="#1e1e1e">CS:IP = F000:FFF0</text>
+<text x="200.0" y="93.8" font-size="16" fill="#1e1e1e">Solo direcciona 1 MB</text>
+<rect x="700.0" y="0.0" width="430.0" height="118.0" rx="8" fill="#e9ecef" stroke="#1e1e1e"/>
+<text x="710.0" y="29.2" font-size="20" fill="#1e1e1e">El procesador sale de reset</text>
+<text x="710.0" y="55.4" font-size="16" fill="#1e1e1e">Modo supervisor, 32 bits</text>
+<text x="710.0" y="74.6" font-size="16" fill="#1e1e1e">PC = vector de reset</text>
+<text x="710.0" y="93.8" font-size="16" fill="#1e1e1e">Direcciona 4 GB, sin segmentos</text>
+<polyline points="628.0,59.0 692.0,59.0" fill="none" stroke="#868e96" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="0.0" y="205.3" font-size="18" fill="#c92a2a">Firmware</text>
+<text x="0.0" y="226.9" font-size="18" fill="#c92a2a">de fábrica:</text>
+<text x="0.0" y="248.5" font-size="18" fill="#c92a2a">no se toca</text>
+<rect x="190.0" y="174.0" width="430.0" height="118.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e"/>
+<text x="200.0" y="203.2" font-size="20" fill="#1e1e1e">BIOS</text>
+<text x="200.0" y="229.4" font-size="16" fill="#1e1e1e">ROM en la placa madre</text>
+<text x="200.0" y="248.6" font-size="16" fill="#1e1e1e">Inicializa el hardware</text>
+<text x="200.0" y="267.8" font-size="16" fill="#1e1e1e">Busca un disco de arranque</text>
+<polyline points="405.0,122.0 405.0,170.0" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="405.0" y1="170.0" x2="410.2" y2="159.2" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="405.0" y1="170.0" x2="399.8" y2="159.2" stroke="#1e1e1e" stroke-width="2"/>
+<rect x="700.0" y="174.0" width="430.0" height="118.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e"/>
+<text x="710.0" y="203.2" font-size="20" fill="#1e1e1e">ROM del chip</text>
+<text x="710.0" y="229.4" font-size="16" fill="#1e1e1e">Dentro del AM335x</text>
+<text x="710.0" y="248.6" font-size="16" fill="#1e1e1e">Configura relojes y watchdog</text>
+<text x="710.0" y="267.8" font-size="16" fill="#1e1e1e">Busca MLO en la SD (FAT)</text>
+<polyline points="915.0,122.0 915.0,170.0" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="915.0" y1="170.0" x2="920.2" y2="159.2" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="915.0" y1="170.0" x2="909.8" y2="159.2" stroke="#1e1e1e" stroke-width="2"/>
+<polyline points="628.0,233.0 692.0,233.0" fill="none" stroke="#868e96" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="0.0" y="379.3" font-size="18" fill="#1971c2">Primer</text>
+<text x="0.0" y="400.9" font-size="18" fill="#1971c2">programa</text>
+<text x="0.0" y="422.5" font-size="18" fill="#1971c2">nuestro</text>
+<rect x="190.0" y="348.0" width="430.0" height="118.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e"/>
+<text x="200.0" y="377.2" font-size="20" fill="#1e1e1e">Sector de arranque</text>
+<text x="200.0" y="403.4" font-size="16" fill="#1e1e1e">512 bytes, con firma 55 AA</text>
+<text x="200.0" y="422.6" font-size="16" fill="#1e1e1e">El BIOS lo carga en 0x7C00</text>
+<text x="200.0" y="441.8" font-size="16" fill="#1e1e1e">y salta ahí</text>
+<polyline points="405.0,296.0 405.0,344.0" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="405.0" y1="344.0" x2="410.2" y2="333.2" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="405.0" y1="344.0" x2="399.8" y2="333.2" stroke="#1e1e1e" stroke-width="2"/>
+<rect x="700.0" y="348.0" width="430.0" height="118.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e"/>
+<text x="710.0" y="377.2" font-size="20" fill="#1e1e1e">Archivo MLO</text>
+<text x="710.0" y="403.4" font-size="16" fill="#1e1e1e">Hasta 109 KB, sin firma</text>
+<text x="710.0" y="422.6" font-size="16" fill="#1e1e1e">La ROM lo carga en 0x402F0400</text>
+<text x="710.0" y="441.8" font-size="16" fill="#1e1e1e">(RAM interna del chip) y salta ahí</text>
+<polyline points="915.0,296.0 915.0,344.0" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="915.0" y1="344.0" x2="920.2" y2="333.2" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="915.0" y1="344.0" x2="909.8" y2="333.2" stroke="#1e1e1e" stroke-width="2"/>
+<polyline points="628.0,407.0 692.0,407.0" fill="none" stroke="#868e96" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="0.0" y="553.3" font-size="18" fill="#1e1e1e">Cargador</text>
+<rect x="190.0" y="522.0" width="430.0" height="118.0" rx="8" fill="#e9ecef" stroke="#1e1e1e"/>
+<text x="200.0" y="551.2" font-size="20" fill="#1e1e1e">GRUB</text>
+<text x="200.0" y="577.4" font-size="16" fill="#1e1e1e">Pasa a modo protegido</text>
+<text x="200.0" y="596.6" font-size="16" fill="#1e1e1e">Lee el kernel del disco</text>
+<text x="200.0" y="615.8" font-size="16" fill="#1e1e1e">y lo copia a memoria</text>
+<polyline points="405.0,470.0 405.0,518.0" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="405.0" y1="518.0" x2="410.2" y2="507.2" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="405.0" y1="518.0" x2="399.8" y2="507.2" stroke="#1e1e1e" stroke-width="2"/>
+<rect x="700.0" y="522.0" width="430.0" height="118.0" rx="8" fill="#e9ecef" stroke="#1e1e1e"/>
+<text x="710.0" y="551.2" font-size="20" fill="#1e1e1e">U-Boot</text>
+<text x="710.0" y="577.4" font-size="16" fill="#1e1e1e">Configura la DDR de 512 MB</text>
+<text x="710.0" y="596.6" font-size="16" fill="#1e1e1e">Lee el kernel de la SD</text>
+<text x="710.0" y="615.8" font-size="16" fill="#1e1e1e">y lo copia a memoria</text>
+<polyline points="915.0,470.0 915.0,518.0" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="915.0" y1="518.0" x2="920.2" y2="507.2" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="915.0" y1="518.0" x2="909.8" y2="507.2" stroke="#1e1e1e" stroke-width="2"/>
+<polyline points="628.0,581.0 692.0,581.0" fill="none" stroke="#868e96" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="0.0" y="727.3" font-size="18" fill="#1e1e1e">Sistema</text>
+<text x="0.0" y="748.9" font-size="18" fill="#1e1e1e">operativo</text>
+<rect x="190.0" y="696.0" width="430.0" height="118.0" rx="8" fill="#e9ecef" stroke="#1e1e1e"/>
+<text x="200.0" y="725.2" font-size="20" fill="#1e1e1e">Kernel</text>
+<text x="200.0" y="751.4" font-size="16" fill="#1e1e1e">Linux u otro sistema</text>
+<polyline points="405.0,644.0 405.0,692.0" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="405.0" y1="692.0" x2="410.2" y2="681.2" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="405.0" y1="692.0" x2="399.8" y2="681.2" stroke="#1e1e1e" stroke-width="2"/>
+<rect x="700.0" y="696.0" width="430.0" height="118.0" rx="8" fill="#e9ecef" stroke="#1e1e1e"/>
+<text x="710.0" y="725.2" font-size="20" fill="#1e1e1e">Kernel</text>
+<text x="710.0" y="751.4" font-size="16" fill="#1e1e1e">Linux u otro sistema</text>
+<polyline points="915.0,644.0 915.0,692.0" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="915.0" y1="692.0" x2="920.2" y2="681.2" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="915.0" y1="692.0" x2="909.8" y2="681.2" stroke="#1e1e1e" stroke-width="2"/>
+<polyline points="628.0,755.0 692.0,755.0" fill="none" stroke="#868e96" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="190.0" y="858.4" font-size="15" fill="#1971c2">En este apunte el MLO no es un cargador: es directamente nuestro programa,</text>
+<text x="190.0" y="876.4" font-size="15" fill="#1971c2">y la cadena termina ahí (no hay U-Boot ni kernel).</text>
+</svg>

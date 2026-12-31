@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -29 856 833" width="856" height="833" font-family="DejaVu Sans Mono, Cascadia Code, Consolas, monospace">
+<rect x="-20" y="-29" width="856" height="833" fill="white"/>
+<text x="0.0" y="5.4" font-size="15" fill="#c92a2a">0x40310000</text>
+<rect x="130.0" y="0.0" width="520.0" height="83.6" rx="8" fill="#e9ecef" stroke="#1e1e1e"/>
+<text x="140.0" y="27.3" font-size="18" fill="#1e1e1e">Vectores en RAM y datos de la ROM</text>
+<text x="140.0" y="52.0" font-size="15" fill="#1e1e1e">Para atender una IRQ sin tabla propia: escribir</text>
+<text x="140.0" y="70.0" font-size="15" fill="#1e1e1e">la dirección del handler en 0x4030CE38</text>
+<text x="0.0" y="89.0" font-size="15" fill="#c92a2a">0x4030CE00</text>
+<rect x="130.0" y="83.6" width="520.0" height="65.6" rx="8" fill="#e9ecef" stroke="#1e1e1e"/>
+<text x="140.0" y="110.9" font-size="18" fill="#1e1e1e">Stack público de la ROM (6 KB)</text>
+<text x="140.0" y="135.6" font-size="15" fill="#1e1e1e">El que usó la ROM. Nosotros no lo usamos</text>
+<text x="0.0" y="154.6" font-size="15" fill="#c92a2a">0x4030B800</text>
+<rect x="130.0" y="149.2" width="520.0" height="101.6" rx="8" fill="#ffec99" stroke="#1e1e1e"/>
+<text x="140.0" y="176.5" font-size="18" fill="#1e1e1e">Nuestra pila:  __stack = 0x4030B7F8</text>
+<text x="140.0" y="201.2" font-size="15" fill="#1e1e1e">El sp arranca acá ARRIBA y crece hacia abajo</text>
+<text x="140.0" y="219.2" font-size="15" fill="#1e1e1e">(full descending): cada push le resta al sp</text>
+<text x="140.0" y="237.2" font-size="15" fill="#1e1e1e">y después escribe</text>
+<rect x="130.0" y="250.8" width="520.0" height="101.6" rx="8" fill="#ffffff" stroke="#1e1e1e" stroke-dasharray="7 5"/>
+<text x="140.0" y="278.1" font-size="18" fill="#1e1e1e">Libre: unos 105 KB</text>
+<text x="140.0" y="302.8" font-size="15" fill="#1e1e1e">La pila baja desde arriba; .bss queda abajo</text>
+<text x="140.0" y="320.8" font-size="15" fill="#1e1e1e"></text>
+<text x="140.0" y="338.8" font-size="15" fill="#1e1e1e"></text>
+<text x="0.0" y="357.8" font-size="15" fill="#c92a2a">0x402F1178</text>
+<rect x="130.0" y="352.4" width="520.0" height="119.6" rx="8" fill="#d0bfff" stroke="#1e1e1e"/>
+<text x="140.0" y="379.7" font-size="18" fill="#1e1e1e">.bss   (__bss_inicio … __bss_fin)</text>
+<text x="140.0" y="404.4" font-size="15" fill="#1e1e1e">grilla[512]  cuerpo[512]  cabeza  cola  dir</text>
+<text x="140.0" y="422.4" font-size="15" fill="#1e1e1e">dir_pedida  comida  azar  puntos</text>
+<text x="140.0" y="440.4" font-size="15" fill="#1e1e1e">No está en el MLO: arranca con basura y</text>
+<text x="140.0" y="458.4" font-size="15" fill="#1e1e1e">arranque.s la pone en cero</text>
+<text x="0.0" y="477.4" font-size="15" fill="#c92a2a">0x402F0B5C</text>
+<rect x="130.0" y="472.0" width="520.0" height="65.6" rx="8" fill="#b2f2bb" stroke="#1e1e1e"/>
+<text x="140.0" y="499.3" font-size="18" fill="#1e1e1e">.rodata  y  .data</text>
+<text x="140.0" y="524.0" font-size="15" fill="#1e1e1e">Cadenas, TICK, tablas de movimiento</text>
+<rect x="130.0" y="537.6" width="520.0" height="83.6" rx="8" fill="#a5d8ff" stroke="#1e1e1e"/>
+<text x="140.0" y="564.9" font-size="18" fill="#1e1e1e">.text   código de C</text>
+<text x="140.0" y="589.6" font-size="15" fill="#1e1e1e">puts  dibuja  tecla  espera_tick  paso</text>
+<text x="140.0" y="607.6" font-size="15" fill="#1e1e1e">main (0x402F0598)  plataforma_init  putc  getc</text>
+<rect x="130.0" y="621.2" width="520.0" height="65.6" rx="8" fill="#a5d8ff" stroke="#1e1e1e"/>
+<text x="140.0" y="648.5" font-size="18" fill="#1e1e1e">_start   (sección .inicio)</text>
+<text x="140.0" y="673.2" font-size="15" fill="#1e1e1e">Las 10 instrucciones de arranque.s</text>
+<text x="0.0" y="692.2" font-size="15" fill="#c92a2a">0x402F0400</text>
+<rect x="130.0" y="686.8" width="520.0" height="65.6" rx="8" fill="#ffffff" stroke="#1e1e1e" stroke-dasharray="7 5"/>
+<text x="140.0" y="714.1" font-size="18" fill="#1e1e1e">Encabezado: 8 bytes</text>
+<text x="140.0" y="738.8" font-size="15" fill="#1e1e1e">Está en el archivo; la ROM no lo copia</text>
+<text x="0.0" y="757.8" font-size="15" fill="#c92a2a">0x402F03F8</text>
+<polyline points="666.0,476.0 666.0,682.8" fill="none" stroke="#2f9e44" stroke-width="4"/>
+<text x="678.0" y="556.8" font-size="14" fill="#2f9e44">Lo que viaja</text>
+<text x="678.0" y="573.6" font-size="14" fill="#2f9e44">en el MLO:</text>
+<text x="678.0" y="590.4" font-size="14" fill="#2f9e44">1884 bytes</text>
+<polyline points="816.0,666.8 656.0,666.8" fill="none" stroke="#c92a2a" stroke-width="2"/>
+<line x1="656.0" y1="666.8" x2="666.8" y2="672.0" stroke="#c92a2a" stroke-width="2"/>
+<line x1="656.0" y1="666.8" x2="666.8" y2="661.6" stroke="#c92a2a" stroke-width="2"/>
+<text x="678.0" y="688.2" font-size="14" fill="#c92a2a">la ROM salta acá</text>
+<text x="0.0" y="780.9" font-size="13" fill="#c92a2a">Direcciones altas arriba. Cada número rojo es donde empieza la zona que tiene encima.</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -54 860 548" width="860" height="548" font-family="DejaVu Sans Mono, Cascadia Code, Consolas, monospace">
+<rect x="-20" y="-54" width="860" height="548" fill="white"/>
+<text x="0.0" y="-16.7" font-size="18" fill="#1971c2">Archivo MLO en la tarjeta SD</text>
+<rect x="0.0" y="0.0" width="200.0" height="150.0" rx="8" fill="#ffec99" stroke="#1e1e1e"/>
+<text x="10.0" y="27.3" font-size="18" fill="#1e1e1e">bytes 0 a 3</text>
+<text x="10.0" y="52.0" font-size="15" fill="#1e1e1e">5C 07 00 00</text>
+<text x="10.0" y="70.0" font-size="15" fill="#1e1e1e"></text>
+<text x="10.0" y="88.0" font-size="15" fill="#1e1e1e">tamaño</text>
+<text x="10.0" y="106.0" font-size="15" fill="#1e1e1e">0x0000075C</text>
+<text x="10.0" y="124.0" font-size="15" fill="#1e1e1e">(1884 bytes)</text>
+<rect x="200.0" y="0.0" width="200.0" height="150.0" rx="8" fill="#ffec99" stroke="#1e1e1e"/>
+<text x="210.0" y="27.3" font-size="18" fill="#1e1e1e">bytes 4 a 7</text>
+<text x="210.0" y="52.0" font-size="15" fill="#1e1e1e">00 04 2F 40</text>
+<text x="210.0" y="70.0" font-size="15" fill="#1e1e1e"></text>
+<text x="210.0" y="88.0" font-size="15" fill="#1e1e1e">dirección de carga</text>
+<text x="210.0" y="106.0" font-size="15" fill="#1e1e1e">0x402F0400</text>
+<rect x="400.0" y="0.0" width="420.0" height="150.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e"/>
+<text x="410.0" y="27.3" font-size="18" fill="#1e1e1e">byte 8 en adelante</text>
+<text x="410.0" y="52.0" font-size="15" fill="#1e1e1e">C0 00 0C F1  ...</text>
+<text x="410.0" y="70.0" font-size="15" fill="#1e1e1e"></text>
+<text x="410.0" y="88.0" font-size="15" fill="#1e1e1e">el programa</text>
+<text x="410.0" y="106.0" font-size="15" fill="#1e1e1e">empieza con _start: cpsid if</text>
+<text x="410.0" y="124.0" font-size="15" fill="#1e1e1e">(1884 bytes)</text>
+<polyline points="0.0,168.0 400.0,168.0" fill="none" stroke="#c92a2a" stroke-width="3"/>
+<text x="0.0" y="191.4" font-size="14" fill="#c92a2a">Encabezado: la ROM lo lee, lo usa</text>
+<text x="0.0" y="208.2" font-size="14" fill="#c92a2a">y no lo copia a memoria</text>
+<polyline points="400.0,168.0 820.0,168.0" fill="none" stroke="#1971c2" stroke-width="3"/>
+<text x="400.0" y="191.4" font-size="14" fill="#1971c2">Imagen: es lo que la ROM copia</text>
+<text x="0.0" y="307.3" font-size="18" fill="#1971c2">RAM interna del chip</text>
+<rect x="400.0" y="320.0" width="420.0" height="101.6" rx="8" fill="#a5d8ff" stroke="#1e1e1e"/>
+<text x="410.0" y="347.3" font-size="18" fill="#1e1e1e">0x402F0400</text>
+<text x="410.0" y="372.0" font-size="15" fill="#1e1e1e">_start y el resto del programa</text>
+<text x="410.0" y="390.0" font-size="15" fill="#1e1e1e"></text>
+<text x="410.0" y="408.0" font-size="15" fill="#1e1e1e">La ROM salta acá</text>
+<polyline points="610.0,215.0 610.0,316.0" fill="none" stroke="#1971c2" stroke-width="2"/>
+<line x1="610.0" y1="316.0" x2="615.2" y2="305.2" stroke="#1971c2" stroke-width="2"/>
+<line x1="610.0" y1="316.0" x2="604.8" y2="305.2" stroke="#1971c2" stroke-width="2"/>
+<text x="624.0" y="264.4" font-size="15" fill="#1971c2">copia</text>
+<polyline points="300.0,152.0 300.0,360.0 396.0,360.0" fill="none" stroke="#868e96" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="396.0" y1="360.0" x2="385.2" y2="354.8" stroke="#868e96" stroke-width="2"/>
+<line x1="396.0" y1="360.0" x2="385.2" y2="365.2" stroke="#868e96" stroke-width="2"/>
+<text x="120.0" y="343.4" font-size="14" fill="#495057">le dice dónde</text>
+<text x="120.0" y="360.2" font-size="14" fill="#495057">copiar y saltar</text>
+<text x="0.0" y="453.4" font-size="14" fill="#495057">ARM es little-endian: el byte menos significativo va primero.</text>
+<text x="0.0" y="470.2" font-size="14" fill="#495057">Por eso 0x0000075C aparece en el archivo como 5C 07 00 00.</text>
+</svg>
