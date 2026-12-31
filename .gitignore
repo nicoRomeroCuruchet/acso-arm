@@ -1,0 +1,9 @@
+# Todo lo que se genera con make
+*.o
+*.elf
+*.map
+*.bin
+MLO
+
+# Python
+__pycache__/
